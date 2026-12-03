@@ -118,6 +118,16 @@ contract UserPoolStakingLibraryTest is Test {
         assertGt(rewards, 0, "Stake after min duration should return positive rewards");
     }
 
+    function test_CalculateStakingRewards_RoundsAfterAnnualBonus() public pure {
+        UserPoolStakingLibrary.StakeInfo memory stake;
+        stake.amount = 1e18;
+        stake.isActive = true;
+        stake.lastRewardClaim = 365 days - 1 seconds;
+
+        // One second at 5% APY with a 1% bonus. Rounding before the bonus loses one wei.
+        assertEq(UserPoolStakingLibrary.calculateStakingRewards(stake, BASE_APY, 365 days), 1_601_344_495);
+    }
+
     /**
      * @notice Test rewards calculation with bonus for long duration
      */

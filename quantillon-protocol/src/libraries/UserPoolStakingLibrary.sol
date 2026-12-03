@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.24;
 
+import {Math} from "@openzeppelin/contracts/utils/math/Math.sol";
 import {VaultMath} from "./VaultMath.sol";
 import {CommonErrorLibrary} from "./CommonErrorLibrary.sol";
 
@@ -27,7 +28,7 @@ library UserPoolStakingLibrary {
      * @custom:oracle No oracle dependencies.
      */
     function version() external pure returns (string memory) {
-        return "1.0.1";
+        return "1.0.2";
     }
 
     using VaultMath for uint256;
@@ -90,14 +91,13 @@ library UserPoolStakingLibrary {
             return 0;
         }
 
-        // Calculate rewards based on APY and time elapsed
-        rewards = (stakeInfo.amount * stakingAPY * timeElapsed) / (365 days * 10000);
-        
-        // Apply bonus for longer stake duration
+        uint256 bonusMultiplier = 10_000;
         if (stakeDuration > 30 days) {
-            uint256 bonusMultiplier = 10000 + ((stakeDuration - 30 days) * 100) / (365 days - 30 days);
-            rewards = (rewards * bonusMultiplier) / 10000;
+            bonusMultiplier += ((stakeDuration - 30 days) * 100) / (365 days - 30 days);
         }
+
+        // Apply the basis-point bonus before rounding the payout to whole token units.
+        return Math.mulDiv(stakeInfo.amount * stakingAPY * timeElapsed, bonusMultiplier, 365 days * 10_000 * 10_000);
     }
 
     /**

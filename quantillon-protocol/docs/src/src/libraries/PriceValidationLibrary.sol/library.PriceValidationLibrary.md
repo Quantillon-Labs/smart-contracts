@@ -5,7 +5,7 @@
 PriceValidationLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Library for price validation and deviation checks
 

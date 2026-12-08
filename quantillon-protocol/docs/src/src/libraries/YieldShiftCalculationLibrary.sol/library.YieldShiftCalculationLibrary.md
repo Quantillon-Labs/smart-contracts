@@ -5,7 +5,7 @@
 YieldShiftCalculationLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Calculation functions for YieldShift to reduce contract size
 

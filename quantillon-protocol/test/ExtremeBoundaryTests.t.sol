@@ -19,7 +19,7 @@ import {CommonErrorLibrary} from "../src/libraries/CommonErrorLibrary.sol";
  *      - Overflow prevention mechanisms
  *      - Rounding behavior at boundaries
  *
- * @author Quantillon Labs
+ * @author Quantillon Protocol
  * @custom:security-contact team@quantillon.money
  */
 contract ExtremeBoundaryTests is Test {

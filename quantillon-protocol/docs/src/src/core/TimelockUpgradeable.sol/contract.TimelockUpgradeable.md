@@ -8,7 +8,7 @@ Initializable, AccessControlUpgradeable, PausableUpgradeable, [IVersioned](/src/
 TimelockUpgradeable
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Secure upgrade mechanism with timelock and multi-sig requirements
 

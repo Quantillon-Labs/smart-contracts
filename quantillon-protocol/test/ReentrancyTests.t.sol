@@ -237,7 +237,7 @@ contract MaliciousQEURO is IERC20 {
  *      - Read-only reentrancy
  *      - ERC777 hook reentrancy patterns
  *
- * @author Quantillon Labs
+ * @author Quantillon Protocol
  * @custom:security-contact team@quantillon.money
  */
 contract ReentrancyTests is Test {

@@ -5,7 +5,7 @@
 TokenLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Library for essential token operations to reduce contract bytecode size
 

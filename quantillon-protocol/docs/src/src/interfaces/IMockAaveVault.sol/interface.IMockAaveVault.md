@@ -5,7 +5,7 @@
 IMockAaveVault
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Interface for the MockAaveVault (Aave V3 USDC yield vault)
 

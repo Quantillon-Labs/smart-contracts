@@ -5,7 +5,7 @@
 AccessControlLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Access control functions for Quantillon Protocol
 

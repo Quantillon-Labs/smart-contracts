@@ -18,7 +18,7 @@ import {HedgerPoolErrorLibrary} from "../src/libraries/HedgerPoolErrorLibrary.so
  *      - Margin operations validation
  *      - Edge cases and boundary conditions
  *
- * @author Quantillon Labs
+ * @author Quantillon Protocol
  * @custom:security-contact team@quantillon.money
  */
 contract HedgerPoolLogicLibraryTest is Test {

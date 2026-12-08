@@ -293,7 +293,7 @@ This project is licensed under the MIT License - see the [LICENSE](https://githu
 - **Website**: [https://quantillon.money](https://quantillon.money)
 - **Documentation**: [https://docs.quantillon.money](https://docs.quantillon.money)
 - **Discord**: [discord.gg/uk8T9GqdE5](https://discord.gg/uk8T9GqdE5)
-- **X (Twitter)**: [@QuantillonLabs](https://x.com/QuantillonLabs)
+- **X (Twitter)**: [@QuantillonFX](https://x.com/QuantillonFX)
 - **Telegram**: [@QuantillonLabs](https://t.me/QuantillonLabs)
 
 ## 🙏 Acknowledgments

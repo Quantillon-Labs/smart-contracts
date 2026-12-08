@@ -5,7 +5,7 @@
 CommonErrorLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Common errors used across multiple contracts in Quantillon Protocol
 

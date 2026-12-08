@@ -5,7 +5,7 @@
 CommonValidationLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Common validation functions used across multiple contracts
 

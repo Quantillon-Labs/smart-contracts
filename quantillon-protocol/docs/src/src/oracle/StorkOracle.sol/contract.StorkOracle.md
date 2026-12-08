@@ -8,7 +8,7 @@
 StorkOracle
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 EUR/USD and USDC/USD price manager for Quantillon Protocol using Stork Network
 

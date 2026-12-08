@@ -222,7 +222,7 @@ This project is licensed under the MIT License - see the [LICENSE](./quantillon-
 
 - **Website**: [quantillon.money](https://quantillon.money)
 - **Documentation**: [docs.quantillon.money](https://docs.quantillon.money)
-- **X (Twitter)**: [@QuantillonLabs](https://x.com/QuantillonLabs)
+- **X (Twitter)**: [@QuantillonFX](https://x.com/QuantillonFX)
 - **Discord**: [discord.gg/uk8T9GqdE5](https://discord.gg/uk8T9GqdE5)
 - **Telegram**: [@QuantillonLabs](https://t.me/QuantillonLabs)
 
@@ -234,7 +234,7 @@ For comprehensive documentation, setup instructions, and development guides, ple
 
 ---
 
-**Built with ❤️ by the Quantillon Labs team**
+**Built with ❤️ by the Quantillon Protocol team**
 
 
 Yield crediting uses an independent solvency gate above `max(101%, criticalCollateralizationRatio)` and a projected 100% floor; public minting continues to use the live configured mint floor.

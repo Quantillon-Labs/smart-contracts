@@ -5,7 +5,7 @@
 UserPoolStakingLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Staking and reward calculation functions for UserPool to reduce contract size
 

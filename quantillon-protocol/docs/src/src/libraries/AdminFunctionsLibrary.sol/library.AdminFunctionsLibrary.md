@@ -5,7 +5,7 @@
 AdminFunctionsLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Library for rarely used admin functions to reduce contract size
 

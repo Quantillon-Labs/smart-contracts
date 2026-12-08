@@ -8,7 +8,7 @@ Initializable, ReentrancyGuardUpgradeable, AccessControlUpgradeable, PausableUpg
 YieldShift
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Dynamic yield distribution system balancing rewards between users and hedgers
 

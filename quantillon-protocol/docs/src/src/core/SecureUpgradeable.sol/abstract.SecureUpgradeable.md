@@ -8,7 +8,7 @@ UUPSUpgradeable, AccessControlUpgradeable
 SecureUpgradeable
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Secure base contract for upgradeable contracts with timelock protection
 

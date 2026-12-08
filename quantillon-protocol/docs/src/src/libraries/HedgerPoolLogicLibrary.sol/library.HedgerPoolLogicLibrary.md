@@ -5,7 +5,7 @@
 HedgerPoolLogicLibrary
 
 **Author:**
-Quantillon Labs
+Quantillon Protocol
 
 Logic functions for HedgerPool to reduce contract size
 

@@ -8,7 +8,7 @@
 SlippageStorage
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 On-chain storage for EUR/USD order book slippage data published by the Slippage Monitor service
 

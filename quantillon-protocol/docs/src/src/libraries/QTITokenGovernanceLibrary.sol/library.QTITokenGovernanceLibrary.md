@@ -5,7 +5,7 @@
 QTITokenGovernanceLibrary
 
 **Author:**
-Quantillon Labs
+Quantillon Protocol
 
 Library for QTIToken governance calculations and validations
 

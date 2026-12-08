@@ -8,7 +8,7 @@
 HyperliquidEurUsdOracle
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 EUR/USD oracle for Quantillon that mirrors the Hyperliquid xyz:EUR perp mid used to
 execute the protocol hedge, so QEURO mint/redeem prices align with the hedge venue.

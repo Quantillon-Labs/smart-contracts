@@ -505,4 +505,4 @@ Governance Flow (live):
 
 ---
 
-*This architecture document is maintained by Quantillon Labs and updated with each protocol version.*
+*This architecture document is maintained by Quantillon Protocol and updated with each protocol version.*

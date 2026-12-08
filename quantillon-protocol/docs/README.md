@@ -204,7 +204,7 @@ make validate-natspec
 - **Telegram**: [@QuantillonLabs](https://t.me/QuantillonLabs)
 
 ### Community
-- **X (Twitter)**: [@QuantillonLabs](https://x.com/QuantillonLabs)
+- **X (Twitter)**: [@QuantillonFX](https://x.com/QuantillonFX)
 - **Medium**: [medium.com/@quantillonlabs](https://medium.com/@quantillonlabs)
 - **GitHub**: [github.com/Quantillon-Labs](https://github.com/Quantillon-Labs)
 
@@ -246,7 +246,7 @@ Live contract versions are recorded in [`deployments/8453/versions.json`](../dep
 
 ---
 
-*This documentation is maintained by Quantillon Labs and updated regularly.*
+*This documentation is maintained by Quantillon Protocol and updated regularly.*
 
 **Quantillon Protocol** - Building the future of decentralized finance with euro-pegged stability and intelligent yield management.
 

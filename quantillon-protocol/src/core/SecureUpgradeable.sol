@@ -9,7 +9,7 @@ import {CommonErrorLibrary} from "../libraries/CommonErrorLibrary.sol";
 
 /**
  * @title SecureUpgradeable
- * @author Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+ * @author Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
  * @custom:security-contact team@quantillon.money
  * @notice Secure base contract for upgradeable contracts with timelock protection
  * @dev Replaces UUPSUpgradeable with timelock and multi-sig requirements

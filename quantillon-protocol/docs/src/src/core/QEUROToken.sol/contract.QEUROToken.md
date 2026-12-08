@@ -8,7 +8,7 @@ Initializable, ERC20Upgradeable, AccessControlUpgradeable, PausableUpgradeable, 
 QEUROToken
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Euro-pegged stablecoin token for the Quantillon protocol
 

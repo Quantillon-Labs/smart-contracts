@@ -108,7 +108,7 @@ contract TreasuryRecoveryWrapper {
  *      - Edge cases and boundary conditions
  *      - Error conditions and reverts
  *
- * @author Quantillon Labs
+ * @author Quantillon Protocol
  * @custom:security-contact team@quantillon.money
  */
 contract LibraryTests is Test {

@@ -59,7 +59,7 @@ contract MockQTITokenV2 is QTIToken {
  *      - Rollback scenarios
  *      - Version tracking
  *
- * @author Quantillon Labs
+ * @author Quantillon Protocol
  * @custom:security-contact team@quantillon.money
  */
 contract UpgradeTests is Test {

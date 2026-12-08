@@ -5,7 +5,7 @@
 IQEUROToken
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Read-only interface for the QEURO token
 

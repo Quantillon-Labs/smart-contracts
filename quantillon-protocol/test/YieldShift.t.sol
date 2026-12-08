@@ -393,7 +393,7 @@ contract MockStQEUROFactory {
  *      - Access control
  *      - Edge cases and error conditions
  * 
- * @author Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+ * @author Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
  * @custom:security-contact team@quantillon.money
  */
 contract YieldShiftTestSuite is Test {

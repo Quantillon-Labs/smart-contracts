@@ -5,7 +5,7 @@
 FlashLoanProtectionLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Library for protecting contracts against flash loan attacks
 

@@ -8,7 +8,7 @@
 MockStorkOracle
 
 **Author:**
-Quantillon Labs
+Quantillon Protocol
 
 Mock oracle that implements IStorkOracle interface but uses mock data
 

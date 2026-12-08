@@ -5,7 +5,7 @@
 VaultErrorLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Vault-specific errors for QuantillonVault and related operations
 

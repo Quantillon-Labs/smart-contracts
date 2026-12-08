@@ -8,7 +8,7 @@
 OracleRouter
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Router contract that lets governance switch the protocol between two oracle slots
 

@@ -417,4 +417,4 @@ Every contribution, no matter how small, makes a difference. We appreciate your 
 
 ---
 
-*This contributing guide is maintained by Quantillon Labs and updated regularly.*
+*This contributing guide is maintained by Quantillon Protocol and updated regularly.*

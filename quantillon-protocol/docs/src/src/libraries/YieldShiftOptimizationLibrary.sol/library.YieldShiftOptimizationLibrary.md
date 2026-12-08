@@ -5,7 +5,7 @@
 YieldShiftOptimizationLibrary
 
 **Author:**
-Quantillon Labs
+Quantillon Protocol
 
 Library for YieldShift pool metrics, historical data, and utility functions
 

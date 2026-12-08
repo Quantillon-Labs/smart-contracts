@@ -5,7 +5,7 @@
 IMarketOracleAdmin
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Minimal admin surface shared by every oracle that can occupy the router's
 MARKET slot (slot 1)

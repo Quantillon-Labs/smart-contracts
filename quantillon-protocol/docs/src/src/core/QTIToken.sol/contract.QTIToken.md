@@ -8,7 +8,7 @@ Initializable, ERC20Upgradeable, AccessControlUpgradeable, PausableUpgradeable, 
 QTIToken
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Governance token for Quantillon Protocol with vote-escrow mechanics
 

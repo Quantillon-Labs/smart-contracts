@@ -5,7 +5,7 @@
 HedgerPoolErrorLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 HedgerPool-specific errors for Quantillon Protocol
 

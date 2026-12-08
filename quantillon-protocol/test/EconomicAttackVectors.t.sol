@@ -35,7 +35,7 @@ contract FlashLoanProtectionHarness {
  *      - MEV extraction scenarios
  *      - Fee extraction attacks
  *
- * @author Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+ * @author Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
  * @custom:security-contact team@quantillon.money
  */
 contract EconomicAttackVectors is Test {

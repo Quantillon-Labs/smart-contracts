@@ -5,7 +5,7 @@
 YieldValidationLibrary
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Yield-specific validation functions for Quantillon Protocol
 

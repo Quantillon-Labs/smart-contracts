@@ -8,7 +8,7 @@ Initializable, ReentrancyGuardUpgradeable, AccessControlUpgradeable, PausableUpg
 UserPool
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Manages QEURO user deposits, staking, and yield distribution
 

@@ -8,7 +8,7 @@ Initializable, ReentrancyGuardUpgradeable, AccessControlUpgradeable, PausableUpg
 HedgerPool
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Optimized EUR/USD hedging pool for managing currency risk and providing yield
 

@@ -8,7 +8,7 @@
 MockChainlinkOracle
 
 **Author:**
-Quantillon Labs
+Quantillon Protocol
 
 Mock oracle that implements IChainlinkOracle interface but uses mock feeds
 

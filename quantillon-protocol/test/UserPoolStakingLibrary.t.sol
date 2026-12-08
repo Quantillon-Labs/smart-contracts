@@ -19,7 +19,7 @@ import {CommonErrorLibrary} from "../src/libraries/CommonErrorLibrary.sol";
  *      - Pool metrics packing/unpacking
  *      - Edge cases and boundary conditions
  *
- * @author Quantillon Labs
+ * @author Quantillon Protocol
  * @custom:security-contact team@quantillon.money
  */
 contract UserPoolStakingLibraryTest is Test {

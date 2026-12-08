@@ -8,7 +8,7 @@
 IStorkOracle
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Interface for the Quantillon Stork-based oracle
 

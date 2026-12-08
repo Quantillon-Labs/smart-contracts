@@ -5,7 +5,7 @@
 VaultMath
 
 **Author:**
-Quantillon Labs - Nicolas Bellengé - @chewbaccoin
+Quantillon Protocol - Nicolas Bellengé - @chewbaccoin
 
 Mathematical operations library for Quantillon Protocol
 

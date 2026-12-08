@@ -41,7 +41,7 @@ const META_TAGS = `
     <!-- Additional SEO Meta Tags -->
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="language" content="English" />
-    <meta name="author" content="Quantillon Labs" />
+    <meta name="author" content="Quantillon Protocol" />
     <meta name="revisit-after" content="7 days" />
     <meta name="theme-color" content="#0f0f23" />
     <meta name="application-name" content="Quantillon Protocol's smart contracts documentation" />
@@ -67,7 +67,7 @@ const HEADER_HTML = `
 
 const FOOTER_HTML = `
 <footer class="footer" style="padding:20px;border-top:1px solid #232834;margin-top:40px;text-align:center;">
-  <div>&copy; ${new Date().getFullYear()} Quantillon Labs — Generated with <code>forge doc</code></div>
+  <div>&copy; ${new Date().getFullYear()} Quantillon Protocol — Generated with <code>forge doc</code></div>
 </footer>
 `;
 

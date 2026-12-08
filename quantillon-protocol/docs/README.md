@@ -202,7 +202,7 @@ make validate-natspec
 - **Telegram**: [@QuantillonLabs](https://t.me/QuantillonLabs)
 
 ### Community
-- **X (Twitter)**: [@QuantillonLabs](https://x.com/QuantillonLabs)
+- **X (Twitter)**: [@QuantillonFX](https://x.com/QuantillonFX)
 - **Medium**: [medium.com/@quantillonlabs](https://medium.com/@quantillonlabs)
 - **GitHub**: [github.com/Quantillon-Labs](https://github.com/Quantillon-Labs)
 
